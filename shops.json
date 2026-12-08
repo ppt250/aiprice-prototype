@@ -1,0 +1,1 @@
+{"_说明":"种子店铺名单。原站是商家提交申请收录后进这个名单，你要加店就往 shops 里加一行。id 规则：平台-店铺码，和原站 /market/shop/ldxp-guai 同款。","shops":[{"id":"ldxp-guai","name":"怪兽源头小铺","platform":"ldxp","url":"https://wzyp.cn/shop/guai"}]}

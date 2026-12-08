@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+data/prices.db
+data/_trial*.db
+data/real.db.bak-*
+
+# --- Public repo sanitization rules ---
+data/*.db
+data/*.db-*
+data/*.sqlite*
+.env
+.env.*
+
+# --- Deep scrub rules ---
+shops_full.json
+publish_data.json
+publish_data.md
+
+# --- Final public hygiene rules ---
+SYNC.md
+RESTORE.md
+reviews/
